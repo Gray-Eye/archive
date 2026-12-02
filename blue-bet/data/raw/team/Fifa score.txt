@@ -1,0 +1,450 @@
+Fifa score
+Classements mondiaux de la FIFA de:
+10 juil. 2025
+
+1 Argentine Argentine 1885
+2  Espagne Espagne 1867
+3  France France 1862
+4  Angleterre Angleterre 1813
+5  Brésil Brésil 1778
+6  Portugal Portugal 1771
+7  Pays-Bas Pays-Bas 1758
+8  Belgique Belgique 1736
+9  Allemagne Allemagne 1717
+10  Croatie Croatie 1708
+11  Italie Italie 1703
+12  Maroc Maroc 1699
+13  Mexique Mexique 1690
+14  Colombie Colombie 1679
+15  États-Unis États-Unis 1671
+16  Uruguay Uruguay 1671
+17  Japon Japon 1641
+18  Sénégal Sénégal 1635
+19  Suisse Suisse 1635
+20  Iran Iran 1624
+21  Danemark Danemark 1621
+22  Autriche Autriche 1591
+23  Corée du Sud Corée du Sud 1587
+24  Australie Australie 1579
+25  Équateur Équateur 1571
+
+26  Ukraine Ukraine 1557
+27  Turquie Turquie 1553
+28  Canada Canada 1549
+29  Suède Suède 1545
+30  Panama Panama 1545
+31  Pays de Galles Pays de Galles 1529
+32  Serbie Serbie 1523
+33  Norvège Norvège 1519
+34  Égypte Égypte 1519
+35  Russie Russie 1519
+36  Algérie Algérie 1504
+37  Pologne Pologne 1502
+38  Hongrie Hongrie 1501
+39  Grèce Grèce 1498
+40  Costa Rica Costa Rica 1494
+41  Tchéquie Tchéquie 1492
+42  Pérou Pérou 1490
+43  Paraguay Paraguay 1487
+44  Nigéria Nigéria 1484
+45  Côte d'Ivoire Côte d'Ivoire 1483
+46  Venezuela Venezuela 1477
+47  Écosse Écosse 1475
+48  Roumanie Roumanie 1474
+49  Tunisie Tunisie 1471
+50  Slovénie Slovénie 1470
+
+51  Cameroun Cameroun 1467
+52  Slovaquie Slovaquie 1467
+53  Qatar Qatar 1460
+54  Mali Mali 1455
+55  Ouzbékistan Ouzbékistan 1449
+56  Afrique du Sud Afrique du Sud 1443
+57  Chili Chili 1442
+58  Irak Irak 1417
+59  Arabie saoudite Arabie saoudite 1415
+60  Irlande Irlande 1413
+61  République démocratique du Congo RD Congo 1412
+62  Macédoine du Nord Macédoine Nord 1391
+63  Burkina Faso Burkina Faso 1388
+64  Jordanie Jordanie 1388
+65  Émirats arabes unis ÉAU 1380
+66  Honduras Honduras 1380
+67  Géorgie Géorgie 1375
+68  Albanie Albanie 1373
+69  Finlande Finlande 1372
+70  Jamaïque Jamaïque 1363
+71  Irlande du Nord Irlande du Nord 1351
+72  Bosnie-Herzégovine Bosnie 1349
+73  Cap-Vert Cap-Vert 1344
+74  Islande Islande 1338
+75  Israël Israël 1337
+
+76  Ghana Ghana 1333
+77  Monténégro Monténégro 1327
+78  Bolivie Bolivie 1316
+79  Oman Oman 1314
+80  Gabon Gabon 1307
+81  Guinée Guinée 1293
+82  Nouvelle-Zélande N. Zélande 1289
+83  Zambie Zambie 1285
+84  Bulgarie Bulgarie 1284
+85  Angola Angola 1280
+86  Curaçao Curaçao 1277
+87  El Salvador El Salvador 1273
+88  Ouganda Ouganda 1269
+89  Bahreïn Bahreïn 1267
+90  Haïti Haïti 1261
+91  Syrie Syrie 1261
+92  Luxembourg Luxembourg 1260
+93  Guinée équatoriale Guinée équat. 1252
+94  Chine Chine 1249
+95  Kosovo Kosovo 1248
+96  Bénin Bénin 1239
+97  Biélorussie Biélorussie 1237
+98  Palestine Palestine 1236
+99  Mozambique Mozambique 1236
+100  Guatémala Guatémala 1236
+
+101  Trinité-et-Tobago Trinité 1229
+102  Thaïlande Thaïlande 1222
+103  Tanzanie Tanzanie 1209
+104  Kirghizistan Kirghizistan 1209
+105  Arménie Arménie 1205
+106  Tadjikistan Tadjikistan 1203
+107  Comores Comores 1199
+108  Namibie Namibie 1192
+109  Kenya Kenya 1179
+110  Soudan Soudan 1174
+111  Mauritanie Mauritanie 1173
+112  Liban Liban 1172
+113  Viêt Nam Viêt Nam 1170
+114  Kazakhstan Kazakhstan 1165
+115  Madagascar Madagascar 1163
+116  Zimbabwe Zimbabwe 1157
+117  Libye Libye 1155
+118  Indonésie Indonésie 1155
+119  Corée du Nord Corée du Nord 1151
+120  Togo Togo 1149
+121  Niger Niger 1148
+122  Azerbaïdjan Azerbaïdjan 1148
+123  Gambie Gambie 1141
+124  Sierra Leone Sierra Leone 1140
+125  Malaisie Malaisie 1138
+126  Estonie Estonie 1131
+127  Rwanda Rwanda 1125
+128  Chypre Chypre 1124
+129  Malawi Malawi 1121
+130  Nicaragua Nicaragua 1120
+131  Guinée-Bissau Guinée-Bissau 1120
+132  République du Congo Congo 1116
+133  Inde Inde 1113
+134  République centrafricaine Centrafrique 1108
+135  Botswana Botswana 1101
+136  Suriname Suriname 1100
+137  Lettonie Lettonie 1099
+138  Koweït Koweït 1099
+139  Burundi Burundi 1093
+140  Turkménistan Turkménistan 1092
+141  Îles Féroé Îles Féroé 1090
+142  République dominicaine R. dominicaine 1077
+143  Lituanie Lituanie 1069
+144  Libéria Libéria 1068
+145  Philippines Philippines 1066
+146  Éthiopie Éthiopie 1061
+147  Hong Kong Hong Kong 1047
+148  Lesotho Lesotho 1046
+149  Îles Salomon Salomon 1046
+150  Fidji Fidji 1043
+151  Saint-Christophe-et-Niévès St. Kitts/Nevis 1042
+152  Nouvelle-Calédonie N. Calédonie 1040
+153  Guyana Guyana 1037
+154  Moldavie Moldavie 1028
+155  Eswatini Eswatini 1023
+156  Yémen Yémen 1021
+157  Porto Rico Porto Rico 1020
+158  Tahiti Tahiti 1019
+159  Singapour Singapour 1017
+160  Myanmar Myanmar 1004
+161  Afghanistan Afghanistan 1001
+162  Bermudes Bermudes 1000
+163  Antigua-et-Barbuda Antigua-et-Bar. 992
+164  Vanuatu Vanuatu 992
+165  Sainte-Lucie Sainte-Lucie 991
+166  Cuba Cuba 980
+167  Grenade Grenade 978
+168  Malte Malte 977
+169  Soudan du Sud Soudan du Sud 976
+170  Papouasie-Nouvelle-Guinée Papoua.N.Guinée 969
+171  Maldives Maldives 966
+172  Taipei Chinois Taipei Chinois 964
+173  Saint-Vincent-et-les-Grenadines St. Vincent 962
+174  Andorre Andorre 954
+175  Tchad Tchad 925
+176  Népal Népal 923
+177  Maurice Maurice 922
+178  Barbade Barbade 920
+179  Montserrat Montserrat 917
+180  Cambodge Cambodge 910
+181  Belize Belize 904
+182  Dominique Dominique 901
+183  Brunei Darussalam Brunei 901
+184  Bangladesh Bangladesh 899
+185  Laos Laos 890
+186  Bhoutan Bhoutan 889
+187  Samoa américaines Samoa a. 883
+188  Mongolie Mongolie 880
+189  Îles Cook Îles Cook 878
+190  Samoa Samoa 876
+191  Djibouti Djibouti 866
+192  Macao Macao 865
+193  São Tomé-et-Príncipe São Tomé-et-P. 865
+194  Aruba Aruba 861
+195  Timor-Leste Timor-Leste 855
+196  Sri Lanka Sri Lanka 855
+197  Îles Caïmans Îles Caïmans 853
+198  Tonga Tonga 836
+199  Gibraltar Gibraltar 835
+200  Somalie Somalie 832
+201  Pakistan Pakistan 829
+202  Guam Guam 823
+203  Seychelles Seychelles 821
+204  Liechtenstein Liechtenstein 812
+205  Bahamas Bahamas 807
+206  Îles Turques-et-Caïques Turques-Caïques 804
+207  Îles Vierges des États-Unis Vierges a. 780
+208  Îles Vierges britanniques Vierges b. 768
+209  Anguilla Anguilla 759
+210  Saint-Marin Saint-Marin 738 
+
+
+-----------------------------------
+
+10 JUNE 2026
+
+Rank
+↑↓	Team	Current Point	Prev. Point 	Prev. Rank 
+1  (↑2)	  Argentina (ARG)	1,876.11 (+1.30)	1,875	3
+2 	  Spain (ESP)	1,873.87 (-2.53)	1,876	2
+3  (↓2)	  France (FRA)	1,870.69 (-6.63)	1,877	1
+4 	  England (ENG)	1,827.05 (+1.08)	1,826	4
+5 	  Portugal (POR)	1,766.17 (+2.34)	1,764	5
+6 	  Brazil (BRA)	1,765.86 (+4.70)	1,761	6
+7  (↑1)	  Morocco (MAR)	1,755.44 (-0.43)	1,756	8
+8  (↓1)	  Netherlands (NED)	1,753.57 (-4.30)	1,758	7
+9 	  Belgium (BEL)	1,742.23 (+7.52)	1,735	9
+10 	  Germany (GER)	1,735.77 (+5.40)	1,730	10
+11 	  Croatia (CRO)	1,714.87 (-2.20)	1,717	11
+12 	  Italy (ITA)	1,704.73 (+4.36)	1,700	12
+13 	  Colombia (COL)	1,698.35 (+5.26)	1,693	13
+14  (↑1)	  Mexico (MEX)	1,687.48 (+6.45)	1,681	15
+15  (↓1)	  Senegal (SEN)	1,685.24 (-3.75)	1,689	14
+16  (↑1)	  Uruguay (URU)	1,673.07 	1,673	17
+17  (↓1)	  USA (USA)	1,671.24 (-1.89)	1,673	16
+18 	  Japan (JPN)	1,661.58 (+1.15)	1,660	18
+19 	  Switzerland (SUI)	1,650.07 (+0.67)	1,649	19
+20 	  Denmark (DEN)	1,623.81 (+3.00)	1,621	20
+21 	  IR Iran (IRN)	1,619.58 (+4.28)	1,615	21
+22 	  Türkiye (TUR)	1,605.73 (+6.69)	1,599	22
+23 	  Ecuador (ECU)	1,598.51 (+3.73)	1,595	23
+24 	  Austria (AUT)	1,597.41 (+3.96)	1,593	24
+25 	  Korea Republic (KOR)	1,591.63 (+2.97)	1,589	25
+26 	  Nigeria (NGA)	1,586.69 (+1.60)	1,585	26
+27 	  Australia (AUS)	1,579.34 (-1.33)	1,581	27
+28 	  Algeria (ALG)	1,571.04 (+6.78)	1,564	28
+29 	  Egypt (EGY)	1,562.37 (-0.87)	1,563	29
+30 	  Canada (CAN)	1,559.48 (+3.00)	1,556	30
+31 	  Norway (NOR)	1,557.44 (+6.50)	1,551	31
+32 	  Ukraine (UKR)	1,544.96 (-1.92)	1,547	32
+33  (↑1)	  Côte d'Ivoire (CIV)	1,540.87 (+7.89)	1,533	34
+34  (↓1)	  Panama (PAN)	1,539.15 (-1.49)	1,541	33
+35  (↑1)	  Russia (RUS)	1,528.42 (+2.82)	1,526	36
+36  (↓1)	  Poland (POL)	1,526.18 (-1.82)	1,528	35
+37 	  Wales (WAL)	1,516.95 (-7.34)	1,524	37
+38 	  Sweden (SWE)	1,509.79 (-4.98)	1,515	38
+39  (↑2)	  Czechia (CZE)	1,505.74 (+4.36)	1,501	41
+40 	  Paraguay (PAR)	1,505.35 (+1.85)	1,504	40
+41  (↑1)	  Hungary (HUN)	1,505.26 (+4.68)	1,501	42
+42  (↑1)	  Scotland (SCO)	1,503.34 (+4.99)	1,498	43
+43  (↓4)	  Serbia (SRB)	1,502.13 (-6.52)	1,509	39
+44  (↑1)	  Cameroon (CMR)	1,481.24 	1,481	45
+45  (↑1)	  Congo DR (COD)	1,477.06 (-1.29)	1,478	46
+46  (↓2)	  Tunisia (TUN)	1,476.40 (-6.65)	1,483	44
+47  (↑1)	  Slovakia (SVK)	1,473.66 (-0.28)	1,474	48
+48  (↓1)	  Greece (GRE)	1,473.19 (-2.63)	1,476	47
+49 	  Venezuela (VEN)	1,464.31 (-3.74)	1,468	49
+50 	  Uzbekistan (UZB)	1,458.73 (-6.61)	1,465	50
+
+
+Rank
+↑↓	Team	Current Point	Prev. Point 	Prev. Rank 
+51  (↑2)	  Peru (PER)	1,458.54 (+2.67)	1,456	53
+52  (↓1)	  Costa Rica (CRC)	1,457.00 (-2.90)	1,460	51
+53  (↑3)	  Romania (ROU)	1,455.89 (+4.73)	1,451	56
+54  (↓2)	  Mali (MLI)	1,455.59 (-3.54)	1,459	52
+55  (↓1)	  Chile (CHI)	1,455.57 (+0.29)	1,455	54
+56  (↑1)	  Iraq (IRQ)	1,451.16 (+4.02)	1,447	57
+57  (↓2)	  Qatar (QAT)	1,450.31 (-4.65)	1,455	55
+58  (↑1)	  Republic of Ireland (IRL)	1,441.10 (+4.47)	1,437	59
+59  (↓1)	  Slovenia (SVN)	1,441.09 (-5.35)	1,446	58
+60 	  South Africa (RSA)	1,432.71 (+2.98)	1,430	60
+61 	  Saudi Arabia (KSA)	1,422.71 (+1.28)	1,421	61
+62 	  Burkina Faso (BFA)	1,407.76 (-4.73)	1,412	62
+63 	  Jordan (JOR)	1,387.73 (-3.72)	1,391	63
+64  (↑1)	  Bosnia and Herzegovina (BIH)	1,387.22 (+1.38)	1,386	65
+65  (↑1)	  Honduras (HON)	1,378.97 (-1.30)	1,380	66
+66  (↓2)	  Albania (ALB)	1,376.03 (-12.03)	1,388	64
+67  (↑2)	  Cabo Verde (CPV)	1,371.11 (+4.98)	1,366	69
+68 	  United Arab Emirates (UAE)	1,370.47 	1,370	68
+69  (↓2)	  North Macedonia (MKD)	1,369.16 (-2.88)	1,372	67
+70 	  Northern Ireland (NIR)	1,365.30 (+3.14)	1,362	70
+71  (↑1)	  Georgia (GEO)	1,355.26 (+5.08)	1,350	72
+72  (↓1)	  Jamaica (JAM)	1,353.52 (-4.48)	1,358	71
+73  (↑1)	  Ghana (GHA)	1,346.88 (+0.57)	1,346	74
+74  (↑1)	  Iceland (ISL)	1,343.92 (-1.15)	1,345	75
+75  (↓2)	  Finland (FIN)	1,341.92 (-4.49)	1,346	73
+76  (↑1)	  Israel (ISR)	1,333.90 (+5.57)	1,328	77
+77  (↓1)	  Bolivia (BOL)	1,326.00 (-3.42)	1,329	76
+78 	  Kosovo (KOS)	1,319.13 (+0.30)	1,319	78
+79 	  Oman (OMA)	1,311.11 (-2.35)	1,313	79
+80  (↑1)	  Montenegro (MNE)	1,301.98 (+6.46)	1,296	81
+81  (↓1)	  Guinea (GUI)	1,295.60 (-4.41)	1,300	80
+82 	  Curaçao (CUW)	1,294.77 (+0.12)	1,295	82
+83 	  Haiti (HAI)	1,293.09 (+1.38)	1,292	83
+84 	  Syria (SYR)	1,283.06 (-5.50)	1,289	84
+85 	  New Zealand (NZL)	1,275.58 (-5.99)	1,282	85
+86  (↑1)	  Gabon (GAB)	1,272.51 	1,273	87
+87  (↓1)	  Bulgaria (BUL)	1,271.68 (-7.22)	1,279	86
+88 	  Uganda (UGA)	1,264.09 	1,264	88
+89 	  Angola (ANG)	1,263.90 (+0.80)	1,263	89
+90  (↑2)	  Zambia (ZAM)	1,255.82 	1,256	92
+91  (↓1)	  Benin (BEN)	1,255.20 (-3.78)	1,259	90
+92  (↑2)	  China PR (CHN)	1,254.83 (+3.23)	1,252	94
+93  (↓2)	  Bahrain (BHR)	1,254.41 (-4.12)	1,259	91
+94  (↓1)	  Thailand (THA)	1,250.79 (-1.35)	1,252	93
+95 	  Palestine (PLE)	1,243.97 (-0.76)	1,245	95
+96  (↑1)	  Belarus (BLR)	1,242.10 (+6.28)	1,236	97
+97  (↓1)	  Guatemala (GUA)	1,238.74 (-4.73)	1,243	96
+98 	  Luxembourg (LUX)	1,232.82 (+5.05)	1,228	98
+99 	  Vietnam (VIE)	1,225.68 	1,226	99
+100 	  El Salvador (SLV)	1,225.35 (+0.09)	1,225	100
+
+Rank
+↑↓	Team	Current Point	Prev. Point 	Prev. Rank 
+101  (↑2)	  Tajikistan (TJK)	1,224.85 (+3.07)	1,222	103
+102 	  Trinidad and Tobago (TRI)	1,220.77 (-2.17)	1,223	102
+103  (↓2)	  Mozambique (MOZ)	1,217.27 (-7.04)	1,224	101
+104 	  Madagascar (MAD)	1,202.69 (-1.07)	1,204	104
+105 	  Equatorial Guinea (EQG)	1,192.67 (-2.53)	1,195	105
+106  (↑1)	  Kyrgyz Republic (KGZ)	1,191.90 (+0.76)	1,191	107
+107  (↓1)	  Armenia (ARM)	1,190.49 (-0.93)	1,191	106
+108  (↑1)	  Comoros (COM)	1,190.44 (+2.53)	1,188	109
+109  (↓1)	  Lebanon (LBN)	1,187.96 	1,188	108
+110  (↑1)	  Kenya (KEN)	1,185.08 (+2.85)	1,182	111
+111  (↑1)	  Libya (LBY)	1,182.08 	1,182	112
+112  (↓2)	  Kazakhstan (KAZ)	1,181.91 (-1.05)	1,183	110
+113 	  Tanzania (TAN)	1,180.27 	1,180	113
+114  (↑1)	  Mauritania (MTN)	1,176.68 (+5.96)	1,171	115
+115  (↓1)	  Niger (NIG)	1,175.33 (-4.33)	1,180	114
+116 	  The Gambia (GAM)	1,159.64 (-0.74)	1,160	116
+117 	  Sudan (SDN)	1,157.22 	1,157	117
+118  (↑4)	  Indonesia (IDN)	1,154.27 (+9.39)	1,145	122
+119  (↓1)	  Korea DPR (PRK)	1,151.05 	1,151	118
+120  (↓1)	  Sierra Leone (SLE)	1,150.44 (+1.46)	1,149	119
+121 	  Togo (TOG)	1,149.73 (+2.42)	1,147	121
+122  (↓2)	  Namibia (NAM)	1,148.84 	1,149	120
+123 	  Faroe Islands (FRO)	1,137.14 	1,137	123
+124  (↑2)	  Cyprus (CYP)	1,133.24 (+4.91)	1,128	126
+125 	  Suriname (SUR)	1,132.43 	1,132	125
+126  (↓2)	  Azerbaijan (AZE)	1,131.13 (-5.54)	1,137	124
+127  (↑1)	  Rwanda (RWA)	1,126.62 	1,127	128
+128  (↓1)	  Malawi (MWI)	1,122.27 (-5.76)	1,128	127
+129 	  Estonia (EST)	1,121.10 	1,121	129
+130 	  Zimbabwe (ZIM)	1,119.77 (+1.65)	1,118	130
+131 	  Nicaragua (NCA)	1,114.63 (-0.50)	1,115	131
+132 	  Guinea-Bissau (GNB)	1,108.38 	1,108	132
+133  (↑1)	  Kuwait (KUW)	1,106.47 (+1.37)	1,105	134
+134  (↓1)	  Congo (CGO)	1,105.96 	1,106	133
+135 	  Philippines (PHI)	1,098.84 (+4.74)	1,094	135
+136  (↑1)	  Latvia (LVA)	1,090.57 	1,091	137
+137  (↑1)	  Malaysia (MAS)	1,086.22 	1,086	138
+138  (↓2)	  India (IND)	1,084.27 (-6.76)	1,091	136
+139 	  Central African Republic (CTA)	1,082.50 (-1.07)	1,084	139
+140  (↑1)	  Turkmenistan (TKM)	1,078.65 	1,079	141
+141  (↑1)	  Burundi (BDI)	1,077.66 (-0.35)	1,078	142
+142  (↓2)	  Liberia (LBR)	1,077.56 (-1.46)	1,079	140
+143  (↑1)	  Ethiopia (ETH)	1,077.31 (+5.76)	1,072	144
+144  (↓1)	  Dominican Republic (DOM)	1,076.49 (-1.46)	1,078	143
+145 	  Lesotho (LES)	1,064.28 (-2.85)	1,067	145
+146 	  Botswana (BOT)	1,063.63 	1,064	146
+147  (↑1)	  Lithuania (LTU)	1,058.42 	1,058	148
+148  (↓1)	  Singapore (SGP)	1,057.95 (-1.58)	1,060	147
+149 	  Yemen (YEM)	1,049.49 	1,049	149
+150 	  Guyana (GUY)	1,049.32 	1,049	150
+
+Rank
+↑↓	Team	Current Point	Prev. Point 	Prev. Rank 
+151 	  New Caledonia (NCL)	1,036.95 	1,037	151
+152 	  St Kitts and Nevis (SKN)	1,036.33 	1,036	152
+153 	  Solomon Islands (SOL)	1,031.89 	1,032	153
+154  (↑1)	  Hong Kong, China (HKG)	1,027.20 (+0.57)	1,027	155
+155  (↑1)	  Puerto Rico (PUR)	1,024.30 (-1.81)	1,026	156
+156  (↓2)	  Fiji (FIJ)	1,024.28 (-5.42)	1,030	154
+157 	  Tahiti (TAH)	1,019.04 	1,019	157
+158 	  Myanmar (MYA)	1,013.03 (+1.15)	1,012	158
+159 	  Moldova (MDA)	1,007.39 (+3.23)	1,004	159
+160 	  Vanuatu (VAN)	1,002.43 (+5.42)	997	160
+161 	  Malta (MLT)	992.79 (+5.06)	988	161
+162 	  Antigua and Barbuda (ATG)	986.58 	987	162
+163 	  Grenada (GRN)	981.83 (-0.74)	983	163
+164 	  Cuba (CUB)	981.42 	981	164
+165 	  Eswatini (SWZ)	979.01 	979	165
+166  (↑1)	  St Lucia (LCA)	976.71 	977	167
+167  (↓1)	  Bermuda (BER)	975.05 (-1.82)	977	166
+168 	  Papua New Guinea (PNG)	974.90 	975	168
+169 	  Afghanistan (AFG)	971.21 (-1.54)	973	169
+170 	  South Sudan (SSD)	970.94 	971	170
+171 	  St Vincent and the Grenadines (VIN)	968.27 	968	171
+172  (↑1)	  Andorra (AND)	946.43 (+1.09)	945	173
+173  (↓1)	  Maldives (MDV)	943.92 (-11.01)	955	172
+174 	  Chinese Taipei (TPE)	923.78 	924	174
+175  (↑2)	  Cambodia (CAM)	919.28 (+7.74)	912	177
+176  (↓1)	  Montserrat (MSR)	916.75 	917	175
+177  (↓1)	  Nepal (NEP)	914.54 	915	176
+178 	  Mauritius (MRI)	911.49 	911	178
+179 	  Barbados (BRB)	909.89 	910	179
+180 	  Belize (BLZ)	907.00 	907	180
+181 	  Bangladesh (BAN)	902.93 (+3.40)	900	181
+182 	  Dominica (DMA)	897.69 	898	182
+183 	  Chad (CHA)	896.85 	897	183
+184 	  Eritrea (ERI)	887.06 	887	184
+185 	  Laos (LAO)	885.03 	885	185
+186  (↑2)	  Cook Islands (COK)	877.53 	878	188
+187  (↑4)	  Sri Lanka (SRI)	876.86 (+5.04)	872	191
+188  (↑2)	  Samoa (SAM)	876.41 	876	190
+189 	  Aruba (ARU)	875.61 (-1.69)	877	189
+190  (↓3)	  Mongolia (MNG)	874.47 (-5.28)	880	187
+191  (↑1)	  American Samoa (ASA)	871.61 	872	192
+192  (↓6)	  Bhutan (BHU)	870.81 (-9.74)	881	186
+193 	  Brunei Darussalam (BRU)	863.09 	863	193
+194 	  Macau (MAC)	858.03 	858	194
+195  (↑1)	  São Tomé and Príncipe (STP)	855.44 	855	196
+196  (↑1)	  Djibouti (DJI)	853.58 	854	197
+197  (↓2)	  Cayman Islands (CAY)	850.06 (-5.39)	855	195
+198 	  Somalia (SOM)	839.17 	839	198
+199  (↑3)	  Pakistan (PAK)	837.15 (+12.55)	825	202
+200  (↓1)	  Tonga (TGA)	835.64 	836	199
+
+Rank
+↑↓	Team	Current Point	Prev. Point 	Prev. Rank 
+201  (↓1)	  Timor-Leste (TLS)	825.64 	826	200
+202  (↑1)	  Gibraltar (GIB)	820.26 (+10.12)	810	203
+203  (↓2)	  Guam (GUM)	819.54 (-5.89)	825	201
+204 	  Seychelles (SEY)	804.16 	804	204
+205 	  Turks and Caicos Islands (TCA)	803.98 	804	205
+206 	  Liechtenstein (LIE)	797.70 (-5.87)	804	206
+207 	  Bahamas (BAH)	786.82 	787	207
+208  (↑1)	  US Virgin Islands (VIR)	779.76 	780	209
+209  (↓1)	  British Virgin Islands (VGB)	777.41 (-4.73)	782	208
+210 	  Anguilla (AIA)	760.25 	760	210
+211 	  San Marino (SMR)	722.07 (-4.26)	726	211

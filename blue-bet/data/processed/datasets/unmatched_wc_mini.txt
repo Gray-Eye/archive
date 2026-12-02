@@ -1,0 +1,31 @@
+Unmatched names from world_cup_mini (after fuzzy mapping)
+============================================================
+Home unmatched (8):
+  Chinese Taipei
+  England
+  Kosovo
+  Laos
+  Northern Ireland
+  Scotland
+  Tahiti
+  Wales
+
+Away unmatched (8):
+  Chinese Taipei
+  England
+  Kosovo
+  Laos
+  Northern Ireland
+  Scotland
+  Tahiti
+  Wales
+
+Total unique unmatched (8):
+  Chinese Taipei
+  England
+  Kosovo
+  Laos
+  Northern Ireland
+  Scotland
+  Tahiti
+  Wales

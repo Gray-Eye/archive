@@ -1,0 +1,62 @@
+# ==========================================
+# 5. Map Nationality to Standardized Country Name
+# ==========================================
+
+print("Mapping nationalities to country names...")
+nationality_to_country = {
+    # Europe
+    "Albanian": "Albania", "Andorran": "Andorra", "Austrian": "Austria", "Belarusian": "Belarus",
+    "Belgian": "Belgium", "Bosnia and Herzegovina": "Bosnia & Herzegovina", "British": "United Kingdom",
+    "Bulgarian": "Bulgaria", "Croatian": "Croatia", "Cypriot": "Cyprus", "Czech": "Czech Republic",
+    "Danish": "Denmark", "Dutch": "Netherlands", "Estonian": "Estonia", "Faroese": "Faroe Islands",
+    "Finnish": "Finland", "French": "France", "German": "Germany", "Greek": "Greece", "Hungarian": "Hungary",
+    "Icelandic": "Iceland", "Irish": "Ireland", "Italian": "Italy", "Latvian": "Latvia", "Lithuanian": "Lithuania",
+    "Luxembourgian": "Luxembourg", "Macedonian": "North Macedonia", "Maltese": "Malta", "Montenegrin": "Montenegro",
+    "Montserratian": "Montserrat", "Norwegian": "Norway", "Polish": "Poland", "Portuguese": "Portugal",
+    "Romanian": "Romania", "Russian": "Russia", "Scottish": "Scotland", "Serbian": "Serbia", "Slovak": "Slovakia",
+    "Slovenian": "Slovenia", "Spanish": "Spain", "Swedish": "Sweden", "Swiss": "Switzerland", "Ukranian": "Ukraine",
+    "Welsh": "Wales",
+
+    # Asia
+    "Afghan": "Afghanistan", "Armenian": "Armenia", "Azerbaijani": "Azerbaijan", "Bangladeshi": "Bangladesh",
+    "Bhutanese": "Bhutan", "Bruneian": "Brunei", "Cambodian": "Cambodia", "Chinese": "China", "Filipino": "Philippines",
+    "Georgian": "Georgia", "Indian": "India", "Indonesian": "Indonesia", "Iranian": "Iran", "Iraqi": "Iraq",
+    "Israeli": "Israel", "Japanese": "Japan", "Jordanian": "Jordan", "Kazakhstani": "Kazakhstan", "Korean": "South Korea",
+    "Kyrgyz": "Kyrgyzstan", "Laotian": "Laos", "Lebanese": "Lebanon", "Malaysian": "Malaysia", "Maldivian": "Maldives",
+    "Mongolian": "Mongolia", "Nepalese": "Nepal", "Pakistani": "Pakistan", "Qatari": "Qatar", "Saudi Arabian": "Saudi Arabia",
+    "Singaporean": "Singapore", "Sri Lankan": "Sri Lanka", "Syrian": "Syria", "Tajikistani": "Tajikistan", "Thai": "Thailand",
+    "Timorese": "Timor-Leste", "Turkish": "Turkey", "Turkmen": "Turkmenistan", "Uzbekistani": "Uzbekistan", "Vietnamese": "Vietnam",
+    "Yemeni": "Yemen",
+
+    # Africa
+    "Algerian": "Algeria", "Angolan": "Angola", "Beninese": "Benin", "Botswanan": "Botswana", "Burkinabe": "Burkina Faso",
+    "Burundian": "Burundi", "Cameroonian": "Cameroon", "Cape Verdean": "Cape Verde", "Central African Republic": "Central Africa",
+    "Chadian": "Chad", "Comorian": "Comoros", "Congolese (DRC)": "D.R. Congo", "Congolese (Republic)": "Congo", "Djiboutian": "Djibouti",
+    "Egyptian": "Egypt", "Equatoguinean": "Equatorial Guinea", "Eritrean": "Eritrea", "Ethiopian": "Ethiopia", "Gabonese": "Gabon",
+    "Gambian": "Gambia", "Ghanaian": "Ghana", "Guinean": "Guinea", "Guinea-Bissauan": "Guinea Bissau", "Ivorian": "Ivory Coast",
+    "Kenyan": "Kenya", "Liberian": "Liberia", "Libyan": "Libya", "Malagasy": "Madagascar", "Malawian": "Malawi", "Malian": "Mali",
+    "Mauritanian": "Mauritania", "Mauritius": "Mauritius", "Moroccan": "Morocco", "Mozambican": "Mozambique", "Namibian": "Namibia",
+    "Nigerian": "Nigeria", "Nigerien": "Niger", "Rwandan": "Rwanda", "Senegalese": "Senegal", "Seychellois": "Seychelles",
+    "Sierra Leonean": "Sierra Leone", "Somalian": "Somalia", "South African": "South Africa", "South Sudanese": "South Sudan",
+    "Sudanese": "Sudan", "Tanzanian": "Tanzania", "Togolese": "Togo", "Tunisian": "Tunisia", "Ugandan": "Uganda",
+    "Zambian": "Zambia", "Zimbabwean": "Zimbabwe",
+
+    # Americas
+    "American": "United States", "Antigua and Barbuda": "Antigua and Barbuda", "Argentine": "Argentina", "Bahamian": "Bahamas",
+    "Barbadian": "Barbados", "Belizean": "Belize", "Bermudian": "Bermuda", "Bolivian": "Bolivia", "Brazilian": "Brazil",
+    "Canadian": "Canada", "Chilean": "Chile", "Colombian": "Colombia", "Costa Rican": "Costa Rica", "Cuban": "Cuba",
+    "Dominican": "Dominican Republic", "Ecuadorian": "Ecuador", "Grenadian": "Grenada", "Guatemalan": "Guatemala", "Guyanese": "Guyana",
+    "Haitian": "Haiti", "Honduran": "Honduras", "Jamaican": "Jamaica", "Mexican": "Mexico", "Nicaraguan": "Nicaragua",
+    "Panamanian": "Panama", "Paraguayan": "Paraguay", "Peruvian": "Peru", "Puerto Rican": "Puerto Rico", "Salvadoran": "El Salvador",
+    "Surinamese": "Suriname", "Trinidad and Tobago": "Trinidad & Tobago", "Uruguayan": "Uruguay", "Venezuelan": "Venezuela",
+
+    # Oceania
+    "Australian": "Australia", "Fijian": "Fiji", "New Caledonian": "New Caledonia", "New Zealander": "New Zealand",
+    "Papua New Guinean": "Papua New Guinea", "Samoan": "Samoa", "Solomon Islander": "Solomon Islands", "Tahitian": "Tahiti",
+    "Tongan": "Tonga", "Vanuatuan": "Vanuatu",
+
+    # Special cases & Accented/Hyphenated fixes (Added to match the newly extracted regex outputs)
+    "G": "not found", "not found": "not found", "Emirati": "United Arab Emirates", "Kosovan": "Kosovo",
+    "Northern Irish": "Northern Ireland", "Saint Kitts and Nevis": "Saint Kitts and Nevis", "Saint Lucian": "Saint Lucia",
+    "Burkinabé": "Burkina Faso", "Bissau-Guinean": "Guinea Bissau", "Curaçao": "Curaçao"
+}

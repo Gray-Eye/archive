@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Jupyter notebooks (outputs)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data files (keep raw, ignore generated context files)
+data/processed/context/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Notebook checkpoints
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Generated graph artifacts
+graphify-out/
+
+# Python
+*.pyc
+__pycache__/

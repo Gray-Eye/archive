@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.md",
+    "docs/knowledge.md",
+    "docs/agent/Next_build.md"
+  ],
+  "permission": {
+    "bash": "ask",
+    "edit": "ask",
+    "write": "ask"
+  },
+  "lsp": {
+    "python": true
+  },
+  "commands": {
+    "context": {
+      "template": "Generate a dataframe context file using scripts/utils/context_writer.py for a dataset in data/processed/datasets/",
+      "description": "Generate dataframe context files for AI agent"
+    },
+    "pipeline": {
+      "template": "Run the full player pipeline: scripts/clean/player.py → scripts/features/country.py → scripts/merge/player_value_perf.py",
+      "description": "Run the full player data pipeline"
+    },
+    "explore": {
+      "template": "Open the notebook at notebooks/ to explore data patterns.",
+      "description": "Open exploration notebook"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# {{project_name}} — bootstrap script
+# Auto-generated from Project 0 blueprint.
+# Usage: ./scripts/bootstrap.sh
+# Installs dependencies and sets up the development environment.
+
+set -euo pipefail
+
+echo "==> Bootstrapping {{project_name}}..."
+
+{% if language == "node" -%}
+npm install
+{% elif language == "python" -%}
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+{% elif language == "rust" -%}
+# Rust dependencies are managed by Cargo; nothing extra needed.
+echo "    Rust project — skipping dependency install."
+{% endif -%}
+
+echo "==> Done. {{project_name}} is ready."

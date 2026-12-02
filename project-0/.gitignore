@@ -1,0 +1,15 @@
+# Project 0 root gitignore
+# These apply to the blueprint repo itself.
+# New projects instantiated from templates/ will get their own .gitignore.
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,32 @@
+# {{project_name}} — CI pipeline
+# Auto-generated from Project 0 blueprint.
+
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: {% raw %}${{ matrix.os }}{% endraw %}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up environment
+        run: ./scripts/bootstrap.sh
+        shell: bash
+
+      - name: Lint
+        run: ./scripts/lint.sh
+        shell: bash
+
+      - name: Test
+        run: ./scripts/test.sh
+        shell: bash

@@ -1,0 +1,26 @@
+{
+  // Project 0 — OpenCode Configuration (root)
+  // This file merges with .opencode/config.json at runtime.
+  // .opencode/ takes precedence for overlapping keys.
+
+  "projectName": "Project 0",
+  "version": "0.1.0",
+  "customInstructions": "Read AGENTS.md, Next_build.md, and blueprint/ before making changes. See templates/config/opencode.json.j2 for instantiation pattern.",
+  "agenticMode": "plan-then-implement",
+  "permission": {
+    "edit": "ask",
+    "write": "ask"
+  },
+  "skills": [
+    {
+      "name": "render-templates",
+      "description": "Render .j2 templates into a new project using scripts/render.py",
+      "command": "python scripts/render.py templates <target> --interactive"
+    },
+    {
+      "name": "init-project",
+      "description": "Initialize a new project from the blueprint",
+      "command": "bash scripts/init.sh <project-name>"
+    }
+  ]
+}

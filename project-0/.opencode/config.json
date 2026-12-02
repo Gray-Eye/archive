@@ -1,0 +1,17 @@
+{
+  "projectName": "Project 0",
+  "customInstructions": "Read AGENTS.md and blueprint/ before making changes. Delegate work to subagents aggressively.",
+  "agenticMode": "plan-then-implement",
+  "skills": [
+    {
+      "name": "render-templates",
+      "description": "Render .j2 templates into a new project using scripts/render.py",
+      "command": "python scripts/render.py templates <target> --interactive"
+    },
+    {
+      "name": "init-project",
+      "description": "Initialize a new project from the blueprint",
+      "command": "bash scripts/init.sh <project-name>"
+    }
+  ]
+}

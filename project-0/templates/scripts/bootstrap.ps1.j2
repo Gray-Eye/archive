@@ -1,0 +1,17 @@
+# {{project_name}} — bootstrap script (PowerShell)
+# Auto-generated from Project 0 blueprint.
+# Usage: .\scripts\bootstrap.ps1
+
+Write-Host "==> Bootstrapping {{project_name}}..."
+
+{% if language == "node" -%}
+npm install
+{% elif language == "python" -%}
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+{% elif language == "rust" -%}
+Write-Host "    Rust project — skipping dependency install."
+{% endif -%}
+
+Write-Host "==> Done. {{project_name}} is ready."

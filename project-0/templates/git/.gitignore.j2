@@ -1,0 +1,45 @@
+# {{project_name}} — .gitignore
+# Auto-generated from Project 0 blueprint.
+
+{% if language == "python" -%}
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+{% elif language == "node" -%}
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+{% elif language == "rust" -%}
+target/
+Cargo.lock
+{% else -%}
+# {{language}}-specific ignores — add below
+{% endif -%}
+
+# Build outputs
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment
+.env
+.env.local
+.*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace

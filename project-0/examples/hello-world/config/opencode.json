@@ -1,0 +1,6 @@
+{
+  "projectName": "hello-world",
+  "version": "0.1.0",
+  "customInstructions": "Read AGENTS.md and blueprint/ before making changes.",
+  "agenticMode": "plan-then-implement"
+}

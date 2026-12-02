@@ -1,0 +1,22 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+
+# === Environment ===
+.env
+*.env
+*.key
+
+# === OS ===
+Thumbs.db
+.DS_Store
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Node (if any JS/TS tooling) ===
+node_modules/

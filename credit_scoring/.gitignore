@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MLflow
+mlruns/
+mlflow_artifact/
+
+# Docker
+*.dockerignore
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data
+*.parquet
+*.pkl
+
+# Credentials
+gcp-credentials.json
+
+# CatBoost
+catboost_info/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/

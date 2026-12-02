@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+
+# MLflow
+mlruns/
+mlflow_artifact/
+
+# Docker
+*.dockerignore
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data
+*.parquetgcp-credentials.json
+
+# Ignore GCP credentials file
+gcp-credentials.json
+
+# ignore CatBoost learning info
+catboost_info/

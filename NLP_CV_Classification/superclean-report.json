@@ -1,0 +1,11 @@
+{
+  "repo": "https://github.com/GuiRho/NLP_CV_Classification.git",
+  "target": "repos\\NLP_CV_Classification",
+  "files_before": 6,
+  "files_after": 6,
+  "changes": [
+    "  Normalised: history\\2_script.py",
+    "  Normalised: history\\functions_p6.py",
+    "  Normalised: history\\project_functions.py"
+  ]
+}

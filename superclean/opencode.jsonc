@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "projectName": "superclean",
+  "version": "0.2.0",
+  "customInstructions": "Read AGENTS.md and .opencode/instructions.md before making changes.",
+  "agenticMode": "plan-then-implement",
+  "agent": {}
+}

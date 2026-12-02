@@ -1,0 +1,13 @@
+# superclean — .gitattributes
+# Auto-generated from Project 0 blueprint.
+
+* text=auto eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.woff2 binary
+*.eot binary
+*.ttf binary

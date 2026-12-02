@@ -1,0 +1,6 @@
+[submodule "repos/energy"]
+	path = repos/energy
+	url = https://github.com/GuiRho/Energy
+[submodule "repos/NLP_CV_Classification"]
+	path = repos/NLP_CV_Classification
+	url = https://github.com/GuiRho/NLP_CV_Classification

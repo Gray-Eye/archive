@@ -1,0 +1,5 @@
+{
+  "projectName": "superclean",
+  "customInstructions": "Read AGENTS.md and .opencode/instructions.md before making changes.",
+  "agenticMode": "plan-then-implement"
+}

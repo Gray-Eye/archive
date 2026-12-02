@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "mda-analyst": {
+      "description": "Identifies architectural, technical, business, operational, security, and agent-operational gaps in a project. Use during project initiation or major feature planning.",
+      "mode": "subagent",
+      "permission": {
+        "edit": "deny",
+        "bash": "ask"
+      }
+    },
+    "mda-analyst-v2": {
+      "description": "Systematically identifies every architectural, technical, business, operational, security, and agent-operational gap in a project using an iterative, self-challenging multi-loop workflow with dual-agent confrontation.",
+      "mode": "subagent",
+      "permission": {
+        "edit": "deny",
+        "bash": "ask"
+      }
+    }
+  }
+}

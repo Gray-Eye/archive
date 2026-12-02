@@ -1,0 +1,133 @@
+Here is the structured backbone for your project, mapped directly from your whiteboard architecture and overview.
+
+Part 1: Minimal Python Script Backbone
+Based on the modules and pseudo-functions on your whiteboard, here is the clean, minimal script architecture.
+
+1_find_offer.py
+import sqlite3
+
+def read_html():
+    """Fetch raw HTML/content from target URL."""
+    pass
+
+def navigate_pages():
+    """Simulate human-like interaction (pagination, keyword searches, filters)."""
+    pass
+
+def extract_offer():
+    """Parse specific job offer details from page content."""
+    pass
+
+def store_offer(offer_data, db_path="offers.db"):
+    """Save raw scraped offer details into the local SQLite database."""
+    pass
+
+if __name__ == "__main__":
+    # Workflow execution
+    pass
+2_processing.py
+def analyze_offer():
+    """Initial text cleaning and basic NLP processing on raw data."""
+    pass
+
+def process_features():
+    """Feature engineering: extract required skills, location, salary, etc."""
+    pass
+
+if __name__ == "__main__":
+    pass
+3_classify_score.py
+def classify_offer():
+    """Categorize job offer types."""
+    pass
+
+def score_opportunity():
+    """Score the job based on match criteria / relevance to profile."""
+    pass
+
+if __name__ == "__main__":
+    pass
+4_prepare_application.py
+def select_offer():
+    """Query high-scoring offers from DB ready for application."""
+    pass
+
+def read_offer():
+    """Load detailed text requirements of the selected offer."""
+    pass
+
+def attribute_cv():
+    """Select the best-fitting CV variant from existing pre-written CVs."""
+    pass
+
+def write_cover():
+    """Generate/tailor a cover letter using templates based on offer analysis."""
+    pass
+
+if __name__ == "__main__":
+    pass
+5_apply.py
+def apply():
+    """Execute autonomous application or trigger final human-in-the-loop report."""
+    pass
+
+if __name__ == "__main__":
+    pass
+6_monitor_viz.py
+def get_metrics():
+    """Fetch status counts from DB (URLs vs Opportunities vs Applied vs Interviews)."""
+    pass
+
+def analyze_process():
+    """Analyze pipeline bottlenecks and success rates."""
+    pass
+
+def visualize():
+    """Render the visualization dashboard (e.g., Streamlit, Dash, or simple plots)."""
+    pass
+
+if __name__ == "__main__":
+    pass
+Part 2: Strategy & Configuration Document (agent.md)
+Create this file in your root directory. It highlights the major technical unknowns and architectural gaps noted on your whiteboard (like the "UDS TBD" marker).
+
+# Project Strategy & Definition Document (agent.md)
+
+## 1. High-Level Pipeline Architecture
+This agent automates the end-to-end funnel of job application acquisition, filtering, tailoring, and tracking. 
+
+[Find Offer] -> [Processing] -> [Classify & Score] -> [Prepare Application] -> [Apply / Report] ^ | └────────────────────────── [ Monitor & Viz ] ───────────────────────────────┘
+
+---
+
+## 2. Technical Decisions & "Must Define" Areas
+
+### ▢ Data Layer & Storage (UDS TBD)
+*Your whiteboard flags "UDS" (Unified Data Store) as TBD next to the Offer DB.*
+* **Action Needed:** Decide if a single relational SQLite file (`offers.db`) is sufficient, or if a Vector Database (e.g., Chroma, FAISS) is required to handle semantic search embeddings for CV-to-Job matching.
+* **Schema Definition:** Define the minimum fields for `Offer DB` (URL, Title, Company, Raw Text, Cleaned Text, Score, Status).
+
+### ▢ Human-Interaction Scraper Simulation
+* **Action Needed:** Choose the scraping stack. For "human-like" pagination and filtering, standard `requests` won't suffice. 
+* **Options:** `Playwright` or `Selenium` to handle dynamic JS renders and mimic human click behavior. Define block-prevention strategies (headers, proxies, delays).
+
+### ▢ Feature Engineering & Scoring Engine
+* **Action Needed:** Quantify how an opportunity gets its "Score". 
+* **Key Rules to Define:**
+    * Hard skill match percentage (Keyword overlap vs Vector cosine similarity).
+    * Negative filters (e.g., specific keywords to auto-reject).
+    * Weighting system (e.g., Location weight = 30%, Skill match = 50%, Experience level = 20%).
+
+### ▢ LLM / Prompt Engineering Framework for Applications
+* **Action Needed:** Establish the generation logic for `write_cover()`.
+* **Context Inputs:** What extra variables should the LLM ingest besides Score and Category? (e.g., Company culture tone, specific focus project from your past).
+* **CV Mapping:** Map specific pre-written CV variants to specific job tags/categories.
+
+### ▢ Autonomy Guardrails (Apply vs. Report)
+* **Action Needed:** Set the exact threshold for autonomous submission vs human-in-the-loop.
+* *Example Strategy:* * `Score > 85%`: Auto-apply.
+    * `60% < Score <= 85%`: Send to daily slack/email report for manual review.
+    * `Score < 60%`: Auto-archive.
+
+### ▢ KPI Schema for Monitoring (Viz)
+* **Action Needed:** Finalize data tracking format to feed the `Monitor & Viz` circle (`URL` vs `Opportunity` vs `Applied` vs `ITV` [Interviews]).

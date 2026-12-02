@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "job-finder"
+version = "0.1.0"
+description = "Autonomous job application pipeline"
+
+[project.scripts]
+job-finder = "src.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+source = ["src"]

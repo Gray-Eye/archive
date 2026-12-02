@@ -1,0 +1,47 @@
+# Core
+requests
+beautifulsoup4
+lxml
+python-dotenv
+pyyaml
+typer
+rich
+
+# Database
+sqlalchemy
+alembic
+
+# NLP & Extraction
+sentence-transformers
+numpy
+
+# Vector Search (install separately on Windows: pip install faiss-cpu)
+faiss-cpu
+
+# Scoring
+scikit-learn
+rapidfuzz
+
+# Model interface
+httpx
+
+# LLM Integration
+openai
+
+# Scraping
+playwright
+
+# Dashboard
+streamlit
+plotly
+
+# Utilities
+loguru
+tenacity
+pydantic
+pydantic-settings
+
+# Testing
+pytest
+pytest-cov
+pytest-mock
